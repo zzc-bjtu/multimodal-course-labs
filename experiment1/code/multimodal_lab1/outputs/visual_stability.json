@@ -1,0 +1,78 @@
+{
+  "note": "Visual diagnostics only. Primary = frozen DINOv2 ImageNet classifier margin. Equal-weight fusion is an exploratory alternative; neighbor k and anchor fraction vary only that alternative.",
+  "classifier_positive_margins": 56,
+  "single_evidence_overlap": {
+    "classifier_margin_primary": {
+      "overlap_with_final": 50,
+      "jaccard_with_final": 1.0
+    },
+    "classifier_margin_from_csv": {
+      "overlap_with_final": 50,
+      "jaccard_with_final": 1.0
+    },
+    "neighbor_vote_only": {
+      "overlap_with_final": 39,
+      "jaccard_with_final": 0.639344262295082
+    },
+    "prototype_only": {
+      "overlap_with_final": 46,
+      "jaccard_with_final": 0.8518518518518519
+    },
+    "equal_weight_three_way_fusion_alternative": {
+      "overlap_with_final": 48,
+      "jaccard_with_final": 0.9230769230769231,
+      "replacement_agreement_with_final": 49
+    }
+  },
+  "image_view_consistency": {
+    "original_view": {
+      "overlap_with_final": 50,
+      "jaccard_with_final": 1.0,
+      "final_selection_same_replacement": 50
+    },
+    "horizontal_flip_view": {
+      "overlap_with_final": 50,
+      "jaccard_with_final": 1.0,
+      "final_selection_same_replacement": 49
+    }
+  },
+  "alternative_equal_weight_fusion_neighbor_k_stability": {
+    "k=10": {
+      "overlap_with_alternative_equal_weight_base": 49,
+      "jaccard_with_alternative_equal_weight_base": 0.9607843137254902
+    },
+    "k=15": {
+      "overlap_with_alternative_equal_weight_base": 49,
+      "jaccard_with_alternative_equal_weight_base": 0.9607843137254902
+    },
+    "k=20": {
+      "overlap_with_alternative_equal_weight_base": 50,
+      "jaccard_with_alternative_equal_weight_base": 1.0
+    },
+    "k=25": {
+      "overlap_with_alternative_equal_weight_base": 49,
+      "jaccard_with_alternative_equal_weight_base": 0.9607843137254902
+    },
+    "k=30": {
+      "overlap_with_alternative_equal_weight_base": 49,
+      "jaccard_with_alternative_equal_weight_base": 0.9607843137254902
+    }
+  },
+  "alternative_equal_weight_fusion_anchor_fraction_stability": {
+    "fraction=0.5": {
+      "anchors": 244,
+      "overlap_with_alternative_equal_weight_base": 49,
+      "jaccard_with_alternative_equal_weight_base": 0.9607843137254902
+    },
+    "fraction=0.6": {
+      "anchors": 298,
+      "overlap_with_alternative_equal_weight_base": 50,
+      "jaccard_with_alternative_equal_weight_base": 1.0
+    },
+    "fraction=0.7": {
+      "anchors": 352,
+      "overlap_with_alternative_equal_weight_base": 49,
+      "jaccard_with_alternative_equal_weight_base": 0.9607843137254902
+    }
+  }
+}

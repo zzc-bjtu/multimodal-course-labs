@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "source": "https://hf-mirror.com",
+  "note": "Pinned files used by Local Multimodal Research Library. SHA256 values come from Hugging Face LFS metadata or were computed from the downloaded bytes.",
+  "models": [
+    {
+      "name": "e5-multilingual-small",
+      "repo": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "role": "paper and topic text encoder",
+      "files": [
+        {
+          "remote_path": "config.json",
+          "local_path": "config.json",
+          "size": 655,
+          "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959"
+        },
+        {
+          "remote_path": "tokenizer.json",
+          "local_path": "tokenizer.json",
+          "size": 17082730,
+          "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+        },
+        {
+          "remote_path": "tokenizer_config.json",
+          "local_path": "tokenizer_config.json",
+          "size": 443,
+          "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+        },
+        {
+          "remote_path": "1_Pooling/config.json",
+          "local_path": "pooling_config.json",
+          "size": 200,
+          "sha256": "987f7a67a38fa564c849bb5d277c52ab9088a84368fc0be31a354125aebb12a0"
+        },
+        {
+          "remote_path": "sentence_bert_config.json",
+          "local_path": "sentence_bert_config.json",
+          "size": 57,
+          "sha256": "948201d8329907aae938fa62f9ceeed53f5694dacc2b87b9f3b78b37ee986529"
+        },
+        {
+          "remote_path": "onnx/model.onnx",
+          "local_path": "model.onnx",
+          "size": 470268510,
+          "sha256": "ca456c06b3a9505ddfd9131408916dd79290368331e7d76bb621f1cba6bc8665"
+        }
+      ]
+    },
+    {
+      "name": "clip-vit-base-patch32-vision",
+      "repo": "Xenova/clip-vit-base-patch32",
+      "revision": "6b7c523703ae26e39be4b03774966f8571c7f523",
+      "role": "CLIP image encoder",
+      "files": [
+        {
+          "remote_path": "onnx/vision_model.onnx",
+          "local_path": "model.onnx",
+          "size": 351685709,
+          "sha256": "fd6e1402a588279d1723c7534d4bcba5bc0b14b47dfab0e46f8c47b8270d7d40"
+        },
+        {
+          "remote_path": "preprocessor_config.json",
+          "local_path": "preprocessor_config.json",
+          "size": 520,
+          "sha256": "6f638fb9401a6d6296feff533ee7efe657b787c49f954f82f5906b36ef2a1b1f"
+        },
+        {
+          "remote_path": "config.json",
+          "local_path": "config.json",
+          "size": 4524,
+          "sha256": "493ef57ff783e42d1530c91b53469b7fdf8db8a9c1408e86998fcb7899a4f495"
+        }
+      ]
+    },
+    {
+      "name": "clip-vit-base-patch32-text-multilingual",
+      "repo": "sentence-transformers/clip-ViT-B-32-multilingual-v1",
+      "revision": "58edf8cada9e398793dca955574a48cbb7f18be2",
+      "role": "multilingual text encoder for image search",
+      "files": [
+        {
+          "remote_path": "config.json",
+          "local_path": "config.json",
+          "size": 572,
+          "sha256": "edc12f518bfc445dedfe8a7c58374ea659525e0b6e67814686bd6cd57f90f8b3"
+        },
+        {
+          "remote_path": "tokenizer.json",
+          "local_path": "tokenizer.json",
+          "size": 1961847,
+          "sha256": "5b4e1a8171c81dfd666ae40265b9530c6e0b3d53923fe8ac493dcc84229adf81"
+        },
+        {
+          "remote_path": "tokenizer_config.json",
+          "local_path": "tokenizer_config.json",
+          "size": 371,
+          "sha256": "8f66d0ad85be46afc77e0bbf48312cff326ddb9e7290926df96a8228d69a814e"
+        },
+        {
+          "remote_path": "modules.json",
+          "local_path": "modules.json",
+          "size": 341,
+          "sha256": "f83ea5d68ac85ec15f650b350f0dc37b03d63abd60442f518e14c06f479beee6"
+        },
+        {
+          "remote_path": "1_Pooling/config.json",
+          "local_path": "pooling_config.json",
+          "size": 190,
+          "sha256": "a37f83ada23e7887be6b88f4998927dbeac0038af301553c7cd5461413bf1a56"
+        },
+        {
+          "remote_path": "2_Dense/config.json",
+          "local_path": "dense_config.json",
+          "size": 115,
+          "sha256": "48f4dfaf605a6c2869cd200970e54911c6c15053781d2bdcf3e81e89e77662ed"
+        },
+        {
+          "remote_path": "2_Dense/model.safetensors",
+          "local_path": "dense.safetensors",
+          "size": 1572984,
+          "sha256": "d12568dc7300970a4d3dbb49068ad16cd89b99840b74b026f8e48071e9414f74"
+        },
+        {
+          "remote_path": "sentence_bert_config.json",
+          "local_path": "sentence_bert_config.json",
+          "size": 53,
+          "sha256": "70f4448f31320443fe3557cacea5abf2dcc4915dda8c80646bec9f3bb0aa5a1f"
+        },
+        {
+          "remote_path": "onnx/model.onnx",
+          "local_path": "model.onnx",
+          "size": 539049415,
+          "sha256": "ca09969eb6e0f36fb1622654d1b47ac2025f576794f48b249a50b78d4b70373f"
+        }
+      ]
+    }
+  ]
+}

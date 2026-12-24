@@ -1,0 +1,38 @@
+{
+  "method": "Image-only DINOv2-ImageNet classifier: annotated-class logit margin against the best other ImageNet class; graph/prototype evidence is reported as ablation only",
+  "records": 441,
+  "candidate_classes": 97,
+  "flagged": 50,
+  "anchors": 298,
+  "anchor_fraction": 0.6,
+  "config": {
+    "neighbors": 20,
+    "neighbor_tau": 0.1,
+    "anchor_fraction": 0.6,
+    "prototype_tau": 0.1,
+    "supervise_temperature": 1.0,
+    "fusion_weights": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "label_weights": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "noise_budget": 50
+  },
+  "selected_fusion_min": 0.8886363636363637,
+  "unselected_fusion_max": 0.8863636363636364,
+  "fusion_ties_at_boundary": 0,
+  "classifier_positive_margin_count": 56,
+  "classifier_selected_margin_min": 11.181775689125061,
+  "classifier_unselected_margin_max": 4.966734886169434,
+  "replacement_changed_from_annotation": 50,
+  "evidence_disagreement_on_selected": {
+    "supervisor_top_other_equals_final": 50,
+    "vote_top_other_equals_final": 42,
+    "prototype_top_other_equals_final": 45
+  }
+}

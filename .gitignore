@@ -1,0 +1,20 @@
+# local environments and scratch files
+/.venv/
+/.tmp/
+/build_tmp/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# local index (rebuild with index_papers / index_images)
+/.mma/
+
+# downloaded models and assignment datasets (fetch with scripts/download_*.py)
+/models/
+/data/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

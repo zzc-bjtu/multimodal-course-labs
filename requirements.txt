@@ -1,0 +1,7 @@
+# Runtime dependencies for the Local Multimodal Research Library
+numpy==2.0.2
+onnxruntime==1.20.1
+tokenizers==0.20.3
+Pillow==11.0.0
+pypdf==6.21.4
+certifi==2026.11.20

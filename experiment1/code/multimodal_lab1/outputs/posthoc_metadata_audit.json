@@ -1,0 +1,86 @@
+{
+  "warning": "Post-hoc metadata consistency audit only; never used by the detector and not human ground truth.",
+  "reference_groups": 97,
+  "reference_impure_groups": 44,
+  "reference_noisy": 50,
+  "final_detection": {
+    "tp": 50,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "final_true_label": {
+    "correct_on_flagged": 50,
+    "correct_on_flagged_tp": 50,
+    "exact_correct_out_of_50_flags": 1.0,
+    "wrong_among_flagged_tp": 0
+  },
+  "single_view_ablation": {
+    "supervised_only": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_label_correct_out_of_50_flags": 50
+    },
+    "neighbor_only": {
+      "tp": 39,
+      "fp": 11,
+      "fn": 11,
+      "precision": 0.78,
+      "recall": 0.78,
+      "f1": 0.78,
+      "exact_label_correct_out_of_50_flags": 36
+    },
+    "prototype_only": {
+      "tp": 46,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.92,
+      "recall": 0.92,
+      "f1": 0.92,
+      "exact_label_correct_out_of_50_flags": 42
+    },
+    "primary_exported_rank": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "exact_label_correct_out_of_50_flags": 50
+    },
+    "rank_supervised": {
+      "tp": 50,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "rank_neighbor": {
+      "tp": 39,
+      "fp": 11,
+      "fn": 11,
+      "precision": 0.78,
+      "recall": 0.78,
+      "f1": 0.78
+    },
+    "rank_prototype": {
+      "tp": 46,
+      "fp": 4,
+      "fn": 4,
+      "precision": 0.92,
+      "recall": 0.92,
+      "f1": 0.92
+    }
+  },
+  "disagreement_sets": {
+    "false_positive_flags": [],
+    "missed_reference_noisy": []
+  }
+}

@@ -1,0 +1,1253 @@
+{
+  "index": "E:\\dsh\\多模态实验2\\local-multimodal-agent\\.mma\\index.sqlite",
+  "stats": {
+    "papers": 50,
+    "chunks": 10576,
+    "images": 128,
+    "db_bytes": 41906176
+  },
+  "papers": {
+    "protocol": "E5 queries: exact titles (index-preservation check) + hand-written paraphrases (sanity only, not held out).",
+    "n_papers": 50,
+    "chunk_hits": 10576,
+    "exact_title_top1": 45,
+    "exact_title_top5": 50,
+    "exact_title_details": [
+      {
+        "id": "1512.03385",
+        "title": "Deep Residual Learning for Image Recognition",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1512.03385",
+          "2103.00020",
+          "2304.02643",
+          "1703.06870",
+          "2005.12872"
+        ]
+      },
+      {
+        "id": "2010.11929",
+        "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+        "top1": false,
+        "top5": true,
+        "ranked_ids": [
+          "2603.14482",
+          "2103.00020",
+          "2010.11929",
+          "2201.12086",
+          "2506.09985"
+        ]
+      },
+      {
+        "id": "1506.02640",
+        "title": "You Only Look Once: Unified, Real-Time Object Detection",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1506.02640",
+          "2005.12872",
+          "2603.14482",
+          "2511.16719",
+          "2311.06242"
+        ]
+      },
+      {
+        "id": "2005.12872",
+        "title": "End-to-End Object Detection with Transformers",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2005.12872",
+          "2511.16719",
+          "2010.11929",
+          "2311.06242",
+          "2508.10104"
+        ]
+      },
+      {
+        "id": "1703.06870",
+        "title": "Mask R-CNN",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1703.06870",
+          "1506.02640",
+          "2311.06242",
+          "2304.02643",
+          "2111.06377"
+        ]
+      },
+      {
+        "id": "2111.06377",
+        "title": "Masked Autoencoders Are Scalable Vision Learners",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2111.06377",
+          "2603.14482",
+          "2311.06242",
+          "2303.15343",
+          "2508.10104"
+        ]
+      },
+      {
+        "id": "2304.07193",
+        "title": "DINOv2: Learning Robust Visual Features without Supervision",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2304.07193",
+          "2508.10104",
+          "2506.09985",
+          "2607.19064",
+          "2511.16719"
+        ]
+      },
+      {
+        "id": "2508.10104",
+        "title": "DINOv3",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2508.10104",
+          "2511.16719",
+          "2603.14482",
+          "2304.07193",
+          "2506.09985"
+        ]
+      },
+      {
+        "id": "2304.02643",
+        "title": "Segment Anything",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2304.02643",
+          "2511.16719",
+          "2607.19064",
+          "2503.20314",
+          "2103.00020"
+        ]
+      },
+      {
+        "id": "2511.16719",
+        "title": "SAM 3: Segment Anything with Concepts",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2511.16719",
+          "2304.02643",
+          "2503.20314",
+          "2111.06377",
+          "2508.10104"
+        ]
+      },
+      {
+        "id": "1706.03762",
+        "title": "Attention Is All You Need",
+        "top1": false,
+        "top5": true,
+        "ranked_ids": [
+          "1908.10084",
+          "2511.16719",
+          "1706.03762",
+          "2005.12872",
+          "2607.19064"
+        ]
+      },
+      {
+        "id": "1810.04805",
+        "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1810.04805",
+          "2005.12872",
+          "2303.08774",
+          "2201.12086",
+          "2005.11401"
+        ]
+      },
+      {
+        "id": "2005.14165",
+        "title": "Language Models are Few-Shot Learners",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2005.14165",
+          "2301.12597",
+          "2204.14198",
+          "2410.24164",
+          "2307.15818"
+        ]
+      },
+      {
+        "id": "1908.10084",
+        "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1908.10084",
+          "1810.04805",
+          "2112.10752",
+          "2005.14165",
+          "2004.04906"
+        ]
+      },
+      {
+        "id": "2004.04906",
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2004.04906",
+          "2005.11401",
+          "2505.09388",
+          "2304.08485",
+          "2303.08774"
+        ]
+      },
+      {
+        "id": "2005.11401",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2005.11401",
+          "2004.04906",
+          "2005.14165",
+          "2201.12086",
+          "2501.12948"
+        ]
+      },
+      {
+        "id": "2407.21783",
+        "title": "The Llama 3 Herd of Models",
+        "top1": false,
+        "top5": true,
+        "ranked_ids": [
+          "2506.09985",
+          "2407.21783",
+          "2406.09246",
+          "2505.09388",
+          "2511.16719"
+        ]
+      },
+      {
+        "id": "2501.12948",
+        "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2501.12948",
+          "2606.19348",
+          "2505.09388",
+          "2511.21631",
+          "1801.01290"
+        ]
+      },
+      {
+        "id": "2505.09388",
+        "title": "Qwen3 Technical Report",
+        "top1": false,
+        "top5": true,
+        "ranked_ids": [
+          "2511.21631",
+          "2505.09388",
+          "2406.09246",
+          "2407.21783",
+          "2605.30280"
+        ]
+      },
+      {
+        "id": "2606.19348",
+        "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2606.19348",
+          "2501.12948",
+          "2407.21783",
+          "2505.09388",
+          "2603.14482"
+        ]
+      },
+      {
+        "id": "2103.00020",
+        "title": "Learning Transferable Visual Models From Natural Language Supervision",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2103.00020",
+          "2307.15818",
+          "2406.09246",
+          "2407.21783",
+          "2503.20314"
+        ]
+      },
+      {
+        "id": "2201.12086",
+        "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2201.12086",
+          "2301.12597",
+          "2406.09246",
+          "2204.14198",
+          "2311.06242"
+        ]
+      },
+      {
+        "id": "2301.12597",
+        "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2301.12597",
+          "2406.09246",
+          "2511.16719",
+          "2201.12086",
+          "2304.08485"
+        ]
+      },
+      {
+        "id": "2204.14198",
+        "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2204.14198",
+          "2304.08485",
+          "2407.21783",
+          "2301.12597",
+          "2303.08774"
+        ]
+      },
+      {
+        "id": "2304.08485",
+        "title": "Visual Instruction Tuning",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2304.08485",
+          "2406.09246",
+          "2506.09985",
+          "2603.14482",
+          "2607.19064"
+        ]
+      },
+      {
+        "id": "2303.15343",
+        "title": "Sigmoid Loss for Language Image Pre-Training",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2303.15343",
+          "2406.09246",
+          "2301.12597",
+          "2502.14786",
+          "2201.12086"
+        ]
+      },
+      {
+        "id": "2311.06242",
+        "title": "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2311.06242",
+          "2204.14198",
+          "2603.14482",
+          "2506.09985",
+          "2605.30280"
+        ]
+      },
+      {
+        "id": "2303.08774",
+        "title": "GPT-4 Technical Report",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2303.08774",
+          "2304.08485",
+          "2501.12948",
+          "2410.24164",
+          "2005.14165"
+        ]
+      },
+      {
+        "id": "2502.14786",
+        "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2502.14786",
+          "2506.09985",
+          "2511.21631",
+          "2603.14482",
+          "2406.09246"
+        ]
+      },
+      {
+        "id": "2511.21631",
+        "title": "Qwen3-VL Technical Report",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2511.21631",
+          "2505.09388",
+          "2406.09246",
+          "2605.30280",
+          "2407.21783"
+        ]
+      },
+      {
+        "id": "1312.6114",
+        "title": "Auto-Encoding Variational Bayes",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1312.6114",
+          "2503.20314",
+          "2607.19064",
+          "1803.10122",
+          "2111.06377"
+        ]
+      },
+      {
+        "id": "1406.2661",
+        "title": "Generative Adversarial Networks",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1406.2661",
+          "2006.11239",
+          "2112.10752",
+          "2010.02502",
+          "1312.6114"
+        ]
+      },
+      {
+        "id": "2006.11239",
+        "title": "Denoising Diffusion Probabilistic Models",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2006.11239",
+          "2010.02502",
+          "2209.03003",
+          "2112.10752",
+          "2410.24164"
+        ]
+      },
+      {
+        "id": "2010.02502",
+        "title": "Denoising Diffusion Implicit Models",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2010.02502",
+          "2006.11239",
+          "2112.10752",
+          "2209.03003",
+          "2210.02747"
+        ]
+      },
+      {
+        "id": "2112.10752",
+        "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2112.10752",
+          "2410.24164",
+          "2607.19064",
+          "2210.02747",
+          "2006.11239"
+        ]
+      },
+      {
+        "id": "2212.09748",
+        "title": "Scalable Diffusion Models with Transformers",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2212.09748",
+          "2112.10752",
+          "2209.03003",
+          "1706.03762",
+          "2605.30280"
+        ]
+      },
+      {
+        "id": "2210.02747",
+        "title": "Flow Matching for Generative Modeling",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2210.02747",
+          "2503.20314",
+          "2209.03003",
+          "1406.2661",
+          "2410.24164"
+        ]
+      },
+      {
+        "id": "2209.03003",
+        "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2209.03003",
+          "2210.02747",
+          "2503.20314",
+          "2406.09246",
+          "2605.30280"
+        ]
+      },
+      {
+        "id": "2503.20314",
+        "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2503.20314",
+          "2304.08485",
+          "2505.09388",
+          "2006.11239",
+          "2112.10752"
+        ]
+      },
+      {
+        "id": "2607.19064",
+        "title": "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2607.19064",
+          "2502.14786",
+          "2503.20314",
+          "2209.03003",
+          "2508.10104"
+        ]
+      },
+      {
+        "id": "1312.5602",
+        "title": "Playing Atari with Deep Reinforcement Learning",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1312.5602",
+          "1803.10122",
+          "1801.01290",
+          "1707.06347",
+          "2307.15818"
+        ]
+      },
+      {
+        "id": "1707.06347",
+        "title": "Proximal Policy Optimization Algorithms",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1707.06347",
+          "2407.21783",
+          "1801.01290",
+          "2501.12948",
+          "2605.30280"
+        ]
+      },
+      {
+        "id": "1801.01290",
+        "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1801.01290",
+          "1707.06347",
+          "1803.10122",
+          "2501.12948",
+          "1312.5602"
+        ]
+      },
+      {
+        "id": "1803.10122",
+        "title": "World Models",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "1803.10122",
+          "2304.08485",
+          "2506.09985",
+          "2407.21783",
+          "2006.11239"
+        ]
+      },
+      {
+        "id": "2307.15818",
+        "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+        "top1": false,
+        "top5": true,
+        "ranked_ids": [
+          "2406.09246",
+          "2307.15818",
+          "2410.24164",
+          "2506.09985",
+          "2605.30280"
+        ]
+      },
+      {
+        "id": "2406.09246",
+        "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2406.09246",
+          "2307.15818",
+          "2605.30280",
+          "2410.24164",
+          "2506.09985"
+        ]
+      },
+      {
+        "id": "2410.24164",
+        "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2410.24164",
+          "2605.30280",
+          "2506.09985",
+          "2406.09246",
+          "2307.15818"
+        ]
+      },
+      {
+        "id": "2506.09985",
+        "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2506.09985",
+          "2603.14482",
+          "2508.10104",
+          "2304.07193",
+          "2103.00020"
+        ]
+      },
+      {
+        "id": "2603.14482",
+        "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2603.14482",
+          "2506.09985",
+          "2508.10104",
+          "2502.14786",
+          "2311.06242"
+        ]
+      },
+      {
+        "id": "2605.30280",
+        "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+        "top1": true,
+        "top5": true,
+        "ranked_ids": [
+          "2605.30280",
+          "2406.09246",
+          "2511.21631",
+          "2307.15818",
+          "2304.08485"
+        ]
+      }
+    ],
+    "paraphrase_hit_top1": 20,
+    "paraphrase_hit_top5": 20,
+    "paraphrases": [
+      {
+        "query": "residual connections for training very deep image recognition networks",
+        "accepted_ids": [
+          "1512.03385"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "1512.03385",
+          "title": "Deep Residual Learning for Image Recognition",
+          "score": 0.8956,
+          "page": 1
+        },
+        "top5_ids": [
+          "1512.03385",
+          "1703.06870",
+          "2304.02643",
+          "2005.12872",
+          "2103.00020"
+        ]
+      },
+      {
+        "query": "one pass object detector predicts bounding boxes and class labels",
+        "accepted_ids": [
+          "1506.02640"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "1506.02640",
+          "title": "You Only Look Once: Unified, Real-Time Object Detection",
+          "score": 0.8843,
+          "page": 5
+        },
+        "top5_ids": [
+          "1506.02640",
+          "2005.12872",
+          "2511.16719",
+          "1703.06870",
+          "1512.03385"
+        ]
+      },
+      {
+        "query": "masked autoencoders reconstruct pixels for scalable vision learning",
+        "accepted_ids": [
+          "2111.06377"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2111.06377",
+          "title": "Masked Autoencoders Are Scalable Vision Learners",
+          "score": 0.9375,
+          "page": 1
+        },
+        "top5_ids": [
+          "2111.06377",
+          "2303.15343",
+          "2508.10104",
+          "2311.06242",
+          "2603.14482"
+        ]
+      },
+      {
+        "query": "bidirectional transformer pretraining for language understanding",
+        "accepted_ids": [
+          "1810.04805"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "1810.04805",
+          "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+          "score": 0.9094,
+          "page": 1
+        },
+        "top5_ids": [
+          "1810.04805",
+          "2212.09748",
+          "2005.11401",
+          "2303.08774",
+          "2407.21783"
+        ]
+      },
+      {
+        "query": "sentence embeddings using siamese BERT networks",
+        "accepted_ids": [
+          "1908.10084"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "1908.10084",
+          "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+          "score": 0.9365,
+          "page": 1
+        },
+        "top5_ids": [
+          "1908.10084",
+          "1810.04805",
+          "2303.15343",
+          "2004.04906",
+          "2005.14165"
+        ]
+      },
+      {
+        "query": "retrieval augmented generation for knowledge intensive NLP tasks",
+        "accepted_ids": [
+          "2005.11401"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2005.11401",
+          "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+          "score": 0.9327,
+          "page": 1
+        },
+        "top5_ids": [
+          "2005.11401",
+          "2004.04906",
+          "2005.14165",
+          "2201.12086",
+          "2407.21783"
+        ]
+      },
+      {
+        "query": "contrastive pretraining of multimodal image text embeddings",
+        "accepted_ids": [
+          "2103.00020",
+          "2303.15343"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2303.15343",
+          "title": "Sigmoid Loss for Language Image Pre-Training",
+          "score": 0.9083,
+          "page": 2
+        },
+        "top5_ids": [
+          "2303.15343",
+          "2103.00020",
+          "2508.10104",
+          "2204.14198",
+          "2311.06242"
+        ]
+      },
+      {
+        "query": "automatic image captioning with bootstrapped language image pretraining",
+        "accepted_ids": [
+          "2201.12086"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2201.12086",
+          "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+          "score": 0.8967,
+          "page": 3
+        },
+        "top5_ids": [
+          "2201.12086",
+          "2311.06242",
+          "2502.14786",
+          "2511.16719",
+          "2301.12597"
+        ]
+      },
+      {
+        "query": "generating high resolution images with latent diffusion models",
+        "accepted_ids": [
+          "2112.10752"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2112.10752",
+          "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+          "score": 0.9089,
+          "page": 1
+        },
+        "top5_ids": [
+          "2112.10752",
+          "2210.02747",
+          "2212.09748",
+          "2410.24164",
+          "2607.19064"
+        ]
+      },
+      {
+        "query": "variational autoencoder for generative modelling",
+        "accepted_ids": [
+          "1312.6114"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "1312.6114",
+          "title": "Auto-Encoding Variational Bayes",
+          "score": 0.9049,
+          "page": 6
+        },
+        "top5_ids": [
+          "1312.6114",
+          "2006.11239",
+          "2209.03003",
+          "2112.10752",
+          "2503.20314"
+        ]
+      },
+      {
+        "query": "proximal policy optimization for reinforcement learning",
+        "accepted_ids": [
+          "1707.06347"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "1707.06347",
+          "title": "Proximal Policy Optimization Algorithms",
+          "score": 0.9187,
+          "page": 1
+        },
+        "top5_ids": [
+          "1707.06347",
+          "2501.12948",
+          "2303.08774",
+          "1801.01290",
+          "2606.19348"
+        ]
+      },
+      {
+        "query": "world models for learning compressed spatial temporal representations",
+        "accepted_ids": [
+          "1803.10122"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "1803.10122",
+          "title": "World Models",
+          "score": 0.8968,
+          "page": 13
+        },
+        "top5_ids": [
+          "1803.10122",
+          "2506.09985",
+          "2603.14482",
+          "2103.00020",
+          "2502.14786"
+        ]
+      },
+      {
+        "query": "multilingual vision language encoder trained with sigmoid loss",
+        "accepted_ids": [
+          "2502.14786",
+          "2303.15343"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2303.15343",
+          "title": "Sigmoid Loss for Language Image Pre-Training",
+          "score": 0.8961,
+          "page": 17
+        },
+        "top5_ids": [
+          "2303.15343",
+          "2506.09985",
+          "2502.14786",
+          "2201.12086",
+          "2204.14198"
+        ]
+      },
+      {
+        "query": "video self supervised learning for understanding prediction and planning",
+        "accepted_ids": [
+          "2506.09985",
+          "2603.14482"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2506.09985",
+          "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+          "score": 0.8971,
+          "page": 2
+        },
+        "top5_ids": [
+          "2506.09985",
+          "2508.10104",
+          "2603.14482",
+          "2201.12086",
+          "2307.15818"
+        ]
+      },
+      {
+        "query": "vision language action model controlling robot arms",
+        "accepted_ids": [
+          "2307.15818",
+          "2406.09246",
+          "2410.24164",
+          "2605.30280"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2307.15818",
+          "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+          "score": 0.8976,
+          "page": 2
+        },
+        "top5_ids": [
+          "2307.15818",
+          "2406.09246",
+          "2410.24164",
+          "2605.30280",
+          "2506.09985"
+        ]
+      },
+      {
+        "query": "segment anything from interactive prompts",
+        "accepted_ids": [
+          "2304.02643",
+          "2511.16719"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2511.16719",
+          "title": "SAM 3: Segment Anything with Concepts",
+          "score": 0.8785,
+          "page": 59
+        },
+        "top5_ids": [
+          "2511.16719",
+          "2304.02643",
+          "2505.09388",
+          "2503.20314",
+          "2304.08485"
+        ]
+      },
+      {
+        "query": "training diffusion models with transformers",
+        "accepted_ids": [
+          "2212.09748"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2212.09748",
+          "title": "Scalable Diffusion Models with Transformers",
+          "score": 0.8927,
+          "page": 2
+        },
+        "top5_ids": [
+          "2212.09748",
+          "2112.10752",
+          "2503.20314",
+          "2209.03003",
+          "2103.00020"
+        ]
+      },
+      {
+        "query": "flow matching for generative modeling",
+        "accepted_ids": [
+          "2210.02747"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2210.02747",
+          "title": "Flow Matching for Generative Modeling",
+          "score": 0.9184,
+          "page": 1
+        },
+        "top5_ids": [
+          "2210.02747",
+          "2503.20314",
+          "2410.24164",
+          "2209.03003",
+          "2607.19064"
+        ]
+      },
+      {
+        "query": "open vocabulary image segmentation with concepts",
+        "accepted_ids": [
+          "2511.16719"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2511.16719",
+          "title": "SAM 3: Segment Anything with Concepts",
+          "score": 0.8898,
+          "page": 2
+        },
+        "top5_ids": [
+          "2511.16719",
+          "2307.15818",
+          "2311.06242",
+          "2502.14786",
+          "2304.08485"
+        ]
+      },
+      {
+        "query": "large language model reasoning with reinforcement learning",
+        "accepted_ids": [
+          "2501.12948"
+        ],
+        "hit_top1": true,
+        "hit_top5": true,
+        "top1": {
+          "id": "2501.12948",
+          "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+          "score": 0.8985,
+          "page": 86
+        },
+        "top5_ids": [
+          "2501.12948",
+          "2511.21631",
+          "2407.21783",
+          "2303.08774",
+          "2307.15818"
+        ]
+      }
+    ],
+    "timings_ms": {
+      "encode_50_titles": 428.4,
+      "search_50_titles": 6371.1,
+      "encode_plus_search_20_paraphrases": 2889.9
+    },
+    "unknown_expected_ids": []
+  },
+  "images": {
+    "protocol": "COCO80 zero-shot text prompts ('a photo of a <class>'); hit = top prediction is one of the COCO box labels in the archive. Optional sanity check, not a full COCO benchmark. Two indexed images have no same-stem label in the course archive and are excluded; no labels were inferred.",
+    "n_images": 128,
+    "images_with_labels": 126,
+    "unlabeled_indexed_images": [
+      "000000000250",
+      "000000000508"
+    ],
+    "orphan_label_stems_not_used": [
+      "000000000656",
+      "000000000659"
+    ],
+    "top1_hit": 111,
+    "top1_hit_rate": 0.881,
+    "top5_hit": 125,
+    "top5_hit_rate": 0.9921,
+    "mean_best_true_class_cosine": 0.2746,
+    "timings_ms": {
+      "encode_80_prompts": 397.5,
+      "score_128_x_80": 0.5
+    },
+    "label_source": "E:\\dsh\\多模态实验2\\local-multimodal-agent\\data\\archives\\coco128.zip",
+    "first_top1_misses": [
+      {
+        "image": "000000000042.jpg",
+        "truth": [
+          "dog"
+        ],
+        "predicted_top1": "tennis racket"
+      },
+      {
+        "image": "000000000073.jpg",
+        "truth": [
+          "motorcycle"
+        ],
+        "predicted_top1": "bicycle"
+      },
+      {
+        "image": "000000000133.jpg",
+        "truth": [
+          "bed",
+          "teddy bear"
+        ],
+        "predicted_top1": "skis"
+      },
+      {
+        "image": "000000000192.jpg",
+        "truth": [
+          "baseball bat",
+          "person"
+        ],
+        "predicted_top1": "baseball glove"
+      },
+      {
+        "image": "000000000294.jpg",
+        "truth": [
+          "clock",
+          "fork",
+          "knife",
+          "microwave",
+          "person",
+          "spoon"
+        ],
+        "predicted_top1": "oven"
+      },
+      {
+        "image": "000000000307.jpg",
+        "truth": [
+          "car",
+          "dog",
+          "frisbee"
+        ],
+        "predicted_top1": "cat"
+      },
+      {
+        "image": "000000000309.jpg",
+        "truth": [
+          "dog",
+          "teddy bear"
+        ],
+        "predicted_top1": "frisbee"
+      },
+      {
+        "image": "000000000315.jpg",
+        "truth": [
+          "chair",
+          "handbag",
+          "person",
+          "umbrella"
+        ],
+        "predicted_top1": "surfboard"
+      },
+      {
+        "image": "000000000387.jpg",
+        "truth": [
+          "cell phone",
+          "laptop"
+        ],
+        "predicted_top1": "tv"
+      },
+      {
+        "image": "000000000436.jpg",
+        "truth": [
+          "donut",
+          "person"
+        ],
+        "predicted_top1": "sandwich"
+      },
+      {
+        "image": "000000000474.jpg",
+        "truth": [
+          "baseball glove",
+          "person"
+        ],
+        "predicted_top1": "frisbee"
+      },
+      {
+        "image": "000000000581.jpg",
+        "truth": [
+          "dog"
+        ],
+        "predicted_top1": "giraffe"
+      },
+      {
+        "image": "000000000590.jpg",
+        "truth": [
+          "bowl",
+          "sink"
+        ],
+        "predicted_top1": "toilet"
+      },
+      {
+        "image": "000000000595.jpg",
+        "truth": [
+          "tv"
+        ],
+        "predicted_top1": "sink"
+      },
+      {
+        "image": "000000000620.jpg",
+        "truth": [
+          "pizza",
+          "refrigerator"
+        ],
+        "predicted_top1": "oven"
+      }
+    ]
+  }
+}

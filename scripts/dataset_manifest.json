@@ -1,0 +1,366 @@
+{
+  "schema_version": 1,
+  "source_note": "Experiment2.md Appendix A (Paper Dataset), lines 163-212; downloaded via export.arxiv.org because arxiv.org timed out in this environment.",
+  "papers": [
+    {
+      "id": "1512.03385",
+      "title": "Deep Residual Learning for Image Recognition",
+      "pdf_url": "https://export.arxiv.org/pdf/1512.03385",
+      "original_url": "https://arxiv.org/pdf/1512.03385",
+      "filename": "1512.03385.pdf"
+    },
+    {
+      "id": "2010.11929",
+      "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+      "pdf_url": "https://export.arxiv.org/pdf/2010.11929",
+      "original_url": "https://arxiv.org/pdf/2010.11929",
+      "filename": "2010.11929.pdf"
+    },
+    {
+      "id": "1506.02640",
+      "title": "You Only Look Once: Unified, Real-Time Object Detection",
+      "pdf_url": "https://export.arxiv.org/pdf/1506.02640",
+      "original_url": "https://arxiv.org/pdf/1506.02640",
+      "filename": "1506.02640.pdf"
+    },
+    {
+      "id": "2005.12872",
+      "title": "End-to-End Object Detection with Transformers",
+      "pdf_url": "https://export.arxiv.org/pdf/2005.12872",
+      "original_url": "https://arxiv.org/pdf/2005.12872",
+      "filename": "2005.12872.pdf"
+    },
+    {
+      "id": "1703.06870",
+      "title": "Mask R-CNN",
+      "pdf_url": "https://export.arxiv.org/pdf/1703.06870",
+      "original_url": "https://arxiv.org/pdf/1703.06870",
+      "filename": "1703.06870.pdf"
+    },
+    {
+      "id": "2111.06377",
+      "title": "Masked Autoencoders Are Scalable Vision Learners",
+      "pdf_url": "https://export.arxiv.org/pdf/2111.06377",
+      "original_url": "https://arxiv.org/pdf/2111.06377",
+      "filename": "2111.06377.pdf"
+    },
+    {
+      "id": "2304.07193",
+      "title": "DINOv2: Learning Robust Visual Features without Supervision",
+      "pdf_url": "https://export.arxiv.org/pdf/2304.07193",
+      "original_url": "https://arxiv.org/pdf/2304.07193",
+      "filename": "2304.07193.pdf"
+    },
+    {
+      "id": "2508.10104",
+      "title": "DINOv3",
+      "pdf_url": "https://export.arxiv.org/pdf/2508.10104",
+      "original_url": "https://arxiv.org/pdf/2508.10104",
+      "filename": "2508.10104.pdf"
+    },
+    {
+      "id": "2304.02643",
+      "title": "Segment Anything",
+      "pdf_url": "https://export.arxiv.org/pdf/2304.02643",
+      "original_url": "https://arxiv.org/pdf/2304.02643",
+      "filename": "2304.02643.pdf"
+    },
+    {
+      "id": "2511.16719",
+      "title": "SAM 3: Segment Anything with Concepts",
+      "pdf_url": "https://export.arxiv.org/pdf/2511.16719",
+      "original_url": "https://arxiv.org/pdf/2511.16719",
+      "filename": "2511.16719.pdf"
+    },
+    {
+      "id": "1706.03762",
+      "title": "Attention Is All You Need",
+      "pdf_url": "https://export.arxiv.org/pdf/1706.03762",
+      "original_url": "https://arxiv.org/pdf/1706.03762",
+      "filename": "1706.03762.pdf"
+    },
+    {
+      "id": "1810.04805",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "pdf_url": "https://export.arxiv.org/pdf/1810.04805",
+      "original_url": "https://arxiv.org/pdf/1810.04805",
+      "filename": "1810.04805.pdf"
+    },
+    {
+      "id": "2005.14165",
+      "title": "Language Models are Few-Shot Learners",
+      "pdf_url": "https://export.arxiv.org/pdf/2005.14165",
+      "original_url": "https://arxiv.org/pdf/2005.14165",
+      "filename": "2005.14165.pdf"
+    },
+    {
+      "id": "1908.10084",
+      "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      "pdf_url": "https://export.arxiv.org/pdf/1908.10084",
+      "original_url": "https://arxiv.org/pdf/1908.10084",
+      "filename": "1908.10084.pdf"
+    },
+    {
+      "id": "2004.04906",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "pdf_url": "https://export.arxiv.org/pdf/2004.04906",
+      "original_url": "https://arxiv.org/pdf/2004.04906",
+      "filename": "2004.04906.pdf"
+    },
+    {
+      "id": "2005.11401",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "pdf_url": "https://export.arxiv.org/pdf/2005.11401",
+      "original_url": "https://arxiv.org/pdf/2005.11401",
+      "filename": "2005.11401.pdf"
+    },
+    {
+      "id": "2407.21783",
+      "title": "The Llama 3 Herd of Models",
+      "pdf_url": "https://export.arxiv.org/pdf/2407.21783",
+      "original_url": "https://arxiv.org/pdf/2407.21783",
+      "filename": "2407.21783.pdf"
+    },
+    {
+      "id": "2501.12948",
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "pdf_url": "https://export.arxiv.org/pdf/2501.12948",
+      "original_url": "https://arxiv.org/pdf/2501.12948",
+      "filename": "2501.12948.pdf"
+    },
+    {
+      "id": "2505.09388",
+      "title": "Qwen3 Technical Report",
+      "pdf_url": "https://export.arxiv.org/pdf/2505.09388",
+      "original_url": "https://arxiv.org/pdf/2505.09388",
+      "filename": "2505.09388.pdf"
+    },
+    {
+      "id": "2606.19348",
+      "title": "DeepSeek-V4: Towards Highly Efficient Million-Token Context Intelligence",
+      "pdf_url": "https://export.arxiv.org/pdf/2606.19348",
+      "original_url": "https://arxiv.org/pdf/2606.19348",
+      "filename": "2606.19348.pdf"
+    },
+    {
+      "id": "2103.00020",
+      "title": "Learning Transferable Visual Models From Natural Language Supervision",
+      "pdf_url": "https://export.arxiv.org/pdf/2103.00020",
+      "original_url": "https://arxiv.org/pdf/2103.00020",
+      "filename": "2103.00020.pdf"
+    },
+    {
+      "id": "2201.12086",
+      "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+      "pdf_url": "https://export.arxiv.org/pdf/2201.12086",
+      "original_url": "https://arxiv.org/pdf/2201.12086",
+      "filename": "2201.12086.pdf"
+    },
+    {
+      "id": "2301.12597",
+      "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+      "pdf_url": "https://export.arxiv.org/pdf/2301.12597",
+      "original_url": "https://arxiv.org/pdf/2301.12597",
+      "filename": "2301.12597.pdf"
+    },
+    {
+      "id": "2204.14198",
+      "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+      "pdf_url": "https://export.arxiv.org/pdf/2204.14198",
+      "original_url": "https://arxiv.org/pdf/2204.14198",
+      "filename": "2204.14198.pdf"
+    },
+    {
+      "id": "2304.08485",
+      "title": "Visual Instruction Tuning",
+      "pdf_url": "https://export.arxiv.org/pdf/2304.08485",
+      "original_url": "https://arxiv.org/pdf/2304.08485",
+      "filename": "2304.08485.pdf"
+    },
+    {
+      "id": "2303.15343",
+      "title": "Sigmoid Loss for Language Image Pre-Training",
+      "pdf_url": "https://export.arxiv.org/pdf/2303.15343",
+      "original_url": "https://arxiv.org/pdf/2303.15343",
+      "filename": "2303.15343.pdf"
+    },
+    {
+      "id": "2311.06242",
+      "title": "Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks",
+      "pdf_url": "https://export.arxiv.org/pdf/2311.06242",
+      "original_url": "https://arxiv.org/pdf/2311.06242",
+      "filename": "2311.06242.pdf"
+    },
+    {
+      "id": "2303.08774",
+      "title": "GPT-4 Technical Report",
+      "pdf_url": "https://export.arxiv.org/pdf/2303.08774",
+      "original_url": "https://arxiv.org/pdf/2303.08774",
+      "filename": "2303.08774.pdf"
+    },
+    {
+      "id": "2502.14786",
+      "title": "SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features",
+      "pdf_url": "https://export.arxiv.org/pdf/2502.14786",
+      "original_url": "https://arxiv.org/pdf/2502.14786",
+      "filename": "2502.14786.pdf"
+    },
+    {
+      "id": "2511.21631",
+      "title": "Qwen3-VL Technical Report",
+      "pdf_url": "https://export.arxiv.org/pdf/2511.21631",
+      "original_url": "https://arxiv.org/pdf/2511.21631",
+      "filename": "2511.21631.pdf"
+    },
+    {
+      "id": "1312.6114",
+      "title": "Auto-Encoding Variational Bayes",
+      "pdf_url": "https://export.arxiv.org/pdf/1312.6114",
+      "original_url": "https://arxiv.org/pdf/1312.6114",
+      "filename": "1312.6114.pdf"
+    },
+    {
+      "id": "1406.2661",
+      "title": "Generative Adversarial Networks",
+      "pdf_url": "https://export.arxiv.org/pdf/1406.2661",
+      "original_url": "https://arxiv.org/pdf/1406.2661",
+      "filename": "1406.2661.pdf"
+    },
+    {
+      "id": "2006.11239",
+      "title": "Denoising Diffusion Probabilistic Models",
+      "pdf_url": "https://export.arxiv.org/pdf/2006.11239",
+      "original_url": "https://arxiv.org/pdf/2006.11239",
+      "filename": "2006.11239.pdf"
+    },
+    {
+      "id": "2010.02502",
+      "title": "Denoising Diffusion Implicit Models",
+      "pdf_url": "https://export.arxiv.org/pdf/2010.02502",
+      "original_url": "https://arxiv.org/pdf/2010.02502",
+      "filename": "2010.02502.pdf"
+    },
+    {
+      "id": "2112.10752",
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "pdf_url": "https://export.arxiv.org/pdf/2112.10752",
+      "original_url": "https://arxiv.org/pdf/2112.10752",
+      "filename": "2112.10752.pdf"
+    },
+    {
+      "id": "2212.09748",
+      "title": "Scalable Diffusion Models with Transformers",
+      "pdf_url": "https://export.arxiv.org/pdf/2212.09748",
+      "original_url": "https://arxiv.org/pdf/2212.09748",
+      "filename": "2212.09748.pdf"
+    },
+    {
+      "id": "2210.02747",
+      "title": "Flow Matching for Generative Modeling",
+      "pdf_url": "https://export.arxiv.org/pdf/2210.02747",
+      "original_url": "https://arxiv.org/pdf/2210.02747",
+      "filename": "2210.02747.pdf"
+    },
+    {
+      "id": "2209.03003",
+      "title": "Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow",
+      "pdf_url": "https://export.arxiv.org/pdf/2209.03003",
+      "original_url": "https://arxiv.org/pdf/2209.03003",
+      "filename": "2209.03003.pdf"
+    },
+    {
+      "id": "2503.20314",
+      "title": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "pdf_url": "https://export.arxiv.org/pdf/2503.20314",
+      "original_url": "https://arxiv.org/pdf/2503.20314",
+      "filename": "2503.20314.pdf"
+    },
+    {
+      "id": "2607.19064",
+      "title": "Mage-Flow: An Efficient Native-Resolution Foundation Model for Image Generation and Editing",
+      "pdf_url": "https://export.arxiv.org/pdf/2607.19064",
+      "original_url": "https://arxiv.org/pdf/2607.19064",
+      "filename": "2607.19064.pdf"
+    },
+    {
+      "id": "1312.5602",
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "pdf_url": "https://export.arxiv.org/pdf/1312.5602",
+      "original_url": "https://arxiv.org/pdf/1312.5602",
+      "filename": "1312.5602.pdf"
+    },
+    {
+      "id": "1707.06347",
+      "title": "Proximal Policy Optimization Algorithms",
+      "pdf_url": "https://export.arxiv.org/pdf/1707.06347",
+      "original_url": "https://arxiv.org/pdf/1707.06347",
+      "filename": "1707.06347.pdf"
+    },
+    {
+      "id": "1801.01290",
+      "title": "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor",
+      "pdf_url": "https://export.arxiv.org/pdf/1801.01290",
+      "original_url": "https://arxiv.org/pdf/1801.01290",
+      "filename": "1801.01290.pdf"
+    },
+    {
+      "id": "1803.10122",
+      "title": "World Models",
+      "pdf_url": "https://export.arxiv.org/pdf/1803.10122",
+      "original_url": "https://arxiv.org/pdf/1803.10122",
+      "filename": "1803.10122.pdf"
+    },
+    {
+      "id": "2307.15818",
+      "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+      "pdf_url": "https://export.arxiv.org/pdf/2307.15818",
+      "original_url": "https://arxiv.org/pdf/2307.15818",
+      "filename": "2307.15818.pdf"
+    },
+    {
+      "id": "2406.09246",
+      "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "pdf_url": "https://export.arxiv.org/pdf/2406.09246",
+      "original_url": "https://arxiv.org/pdf/2406.09246",
+      "filename": "2406.09246.pdf"
+    },
+    {
+      "id": "2410.24164",
+      "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
+      "pdf_url": "https://export.arxiv.org/pdf/2410.24164",
+      "original_url": "https://arxiv.org/pdf/2410.24164",
+      "filename": "2410.24164.pdf"
+    },
+    {
+      "id": "2506.09985",
+      "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+      "pdf_url": "https://export.arxiv.org/pdf/2506.09985",
+      "original_url": "https://arxiv.org/pdf/2506.09985",
+      "filename": "2506.09985.pdf"
+    },
+    {
+      "id": "2603.14482",
+      "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
+      "pdf_url": "https://export.arxiv.org/pdf/2603.14482",
+      "original_url": "https://arxiv.org/pdf/2603.14482",
+      "filename": "2603.14482.pdf"
+    },
+    {
+      "id": "2605.30280",
+      "title": "Qwen-VLA: Unifying Vision-Language-Action Modeling across Tasks, Environments, and Robot Embodiments",
+      "pdf_url": "https://export.arxiv.org/pdf/2605.30280",
+      "original_url": "https://arxiv.org/pdf/2605.30280",
+      "filename": "2605.30280.pdf"
+    }
+  ],
+  "images": {
+    "name": "COCO128",
+    "page_url": "https://docs.ultralytics.com/datasets/detect/coco128",
+    "archive_url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+    "archive_filename": "coco128.zip",
+    "archive_size": 6983030,
+    "images_subdir": "coco128/images/train2017",
+    "expected_images": 128,
+    "note": "The assignment uses only the 128 images in coco128/images/train2017; labels are not used."
+  }
+}

@@ -1,0 +1,2 @@
+# Optional tooling for rebuilding docs/REPORT.pdf. Not needed to run the assistant.
+reportlab==5.2.0

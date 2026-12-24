@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "purpose": "Cached output of frozen vision-only encoders; consumed by visual_detect.py",
+  "records_path": "Experiment1/experiment_1_infos.json",
+  "records_sha256": "a97b052ca588fb579cecf91058cb4fb2187a9aec6eb63e41b899323c6460eade",
+  "filenames_sha256": "cdd5df2fdeb33857a0ad59f2a807302cf62ef8dff7bd25ff7a9e3f0c5bd1296b",
+  "labels_sha256": "8c32029426d53c3d83524c4e9044f9f8126a72c68e2097ec4dde4a133979958e",
+  "record_count": 441,
+  "models_manifest_sha256": "4adf6ec4ad1fde1a1ab1ef0144368e9ab8e6431713072d05c5b102ad21eebe26",
+  "embedding_model": "dinov2-small",
+  "classifier_model": "dinov2-small-imagenet1k",
+  "preprocess": {
+    "color": "RGB",
+    "resize_shortest_edge": 256,
+    "resample": "bicubic",
+    "center_crop": [
+      224,
+      224
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "feature_view": "CLS token, L2-normalized; mean of normalized original and horizontal-flip views, renormalized",
+  "logits_view": "mean of the two original and horizontal-flip 1000-way logit vectors",
+  "arrays": {
+    "embeddings.npy": {
+      "shape": [
+        441,
+        384
+      ],
+      "dtype": "float32",
+      "bytes": 677504,
+      "sha256": "c73a5c7b1fbe70e7c227794a5ab38c5af7263aa1df750fa1bb07fac49034ef00"
+    },
+    "embeddings_orig.npy": {
+      "shape": [
+        441,
+        384
+      ],
+      "dtype": "float32",
+      "bytes": 677504,
+      "sha256": "74e4a3098f398b350a4a3d2649a15d23dc67d1d50b1f88f227f7a633deb5538d"
+    },
+    "embeddings_flip.npy": {
+      "shape": [
+        441,
+        384
+      ],
+      "dtype": "float32",
+      "bytes": 677504,
+      "sha256": "28f9f3fb74cf23a2b2e613597930bfec40a8f5627500da42a1db64563d353b47"
+    },
+    "imagenet_logits.npy": {
+      "shape": [
+        441,
+        1000
+      ],
+      "dtype": "float32",
+      "bytes": 1764128,
+      "sha256": "624668127c04bae88655dcc53ae0b486743ac09124c41ce60d0f8a806d016f59"
+    },
+    "imagenet_logits_orig.npy": {
+      "shape": [
+        441,
+        1000
+      ],
+      "dtype": "float32",
+      "bytes": 1764128,
+      "sha256": "81665d54d41d77e873b00f7d2874ca5b36d4c13f6cf21549f8c615c23971a6c4"
+    },
+    "imagenet_logits_flip.npy": {
+      "shape": [
+        441,
+        1000
+      ],
+      "dtype": "float32",
+      "bytes": 1764128,
+      "sha256": "89d4ec9fd3cf9716885a73733c6c9c87a196be69bc5d9dcc49c387c6027d093e"
+    }
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.0.2",
+    "onnxruntime": "1.20.1",
+    "providers": [
+      "CPUExecutionProvider"
+    ],
+    "batch_size": 8,
+    "intra_op_threads": 8
+  },
+  "elapsed_seconds": 343.874,
+  "smoke_limit": null
+}
