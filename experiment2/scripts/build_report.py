@@ -232,7 +232,7 @@ story.append(H1("二、实验内容与要求"))
 story.append(p("（1）论文语义检索。输入自然语言查询，返回相关论文列表，并给出证据文本片段与页码；<font name='Mono' size='9'>search_paper --files-only</font> 只返回相关文件路径。"))
 story.append(p("（2）论文自动归类。单篇命令 <font name='Mono' size='9'>add_paper</font> 接收一个 PDF 和候选主题，自动选择最匹配的主题并把 PDF 移动到该主题子目录；批量命令 <font name='Mono' size='9'>organize_papers</font> 扫描一个目录下全部 PDF 并逐篇归档。"))
 story.append(p("（3）CLIP 以文搜图。对课程提供的 COCO128 图像建索引，输入文本查询后返回最相关图像的文件路径、相似度分数与原始宽高。"))
-story.append(p("（4）交付要求。仓库根目录提供 <font name='Mono' size='9'>main.py</font> 命令行入口；README 说明功能、安装、依赖、详细用法、技术选型及局限；提交 PDF 实验报告并包含真实运行截图。数据使用课程附录的 50 篇 arXiv 论文；图像只索引 <font name='Mono' size='8.8'>coco128/images/train2017</font> 的 128 张图，不训练模型。"))
+story.append(p("（4）交付要求。实验 2 目录提供 <font name='Mono' size='9'>main.py</font> 命令行入口；README 说明功能、安装、依赖、详细用法、技术选型及局限；提交 PDF 实验报告并包含真实运行截图。数据使用课程附录的 50 篇 arXiv 论文；图像只索引 <font name='Mono' size='8.8'>coco128/images/train2017</font> 的 128 张图，不训练模型。"))
 
 # ==== 3. Environment and data ====
 story.append(H1("三、实验环境与数据"))
@@ -394,7 +394,7 @@ story.append(p("最大的体会是“跑通演示”不等于“效果可靠”�
 
 # ==== 9. Reproduction ====
 story.append(H1("九、复现与验证"))
-story.append(p("在项目根目录激活已安装依赖的虚拟环境后，可按下面的顺序重建模型/数据之外的索引并复算评估。模型与数据下载、每个子命令的完整参数见 README.md；所有路径为相对项目根目录的路径。"))
+story.append(p("在 experiment2 目录激活已安装依赖的虚拟环境后，可按下面的顺序重建模型/数据之外的索引并复算评估。模型与数据下载、每个子命令的完整参数见 README.md；所有路径为相对 experiment2 目录的路径。"))
 story.append(code_block(r"""
 python -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
